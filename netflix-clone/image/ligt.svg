@@ -1,0 +1,39 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="tubeGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a64ca6" />
+      <stop offset="100%" stop-color="#ff4f81" />
+    </linearGradient>
+    <radialGradient id="planetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff4f81" />
+      <stop offset="100%" stop-color="#ff7f50" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="#0b0b2e" />
+
+  <!-- Stars -->
+  <circle cx="60" cy="80" r="2.5" fill="#ff4f81" />
+  <circle cx="120" cy="40" r="2" fill="#a64ca6" />
+  <circle cx="300" cy="90" r="3" fill="#ff4f81" />
+  <circle cx="420" cy="130" r="2.5" fill="#a64ca6" />
+  <circle cx="350" cy="300" r="2" fill="#ff4f81" />
+  <circle cx="200" cy="400" r="2.5" fill="#a64ca6" />
+  <circle cx="100" cy="300" r="2" fill="#ff4f81" />
+
+  <!-- Planet Glow -->
+  <circle cx="400" cy="100" r="40" fill="url(#planetGlow)" />
+  <circle cx="400" cy="100" r="15" fill="#ff7f50" />
+
+  <!-- Telescope Tube -->
+  <rect x="220" y="220" width="30" height="150" rx="15" fill="url(#tubeGradient)" transform="rotate(-30 220 220)" />
+
+  <!-- Telescope Eyepiece -->
+  <rect x="180" y="320" width="30" height="80" rx="10" fill="url(#tubeGradient)" transform="rotate(-30 180 320)" />
+
+  <!-- Tripod Legs -->
+  <line x1="195" y1="420" x2="160" y2="480" stroke="#a64ca6" stroke-width="6" />
+  <line x1="215" y1="420" x2="250" y2="480" stroke="#a64ca6" stroke-width="6" />
+</svg>
